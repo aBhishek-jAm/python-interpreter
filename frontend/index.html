@@ -1,0 +1,65 @@
+<!-- frontend/index.html -->
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Coding Assessment Platform</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div id="app">
+        <header>
+            <h1>Coding Assessment Platform</h1>
+            <div id="timer">Time Left: 20:00</div>
+        </header>
+        
+        <div id="warning-modal" class="modal hidden">
+            <div class="modal-content">
+                <h2>Warning</h2>
+                <p>You are not allowed to switch tabs during the assessment.</p>
+                <p>Warning <span id="warning-count">1</span> of 3.</p>
+                <button id="acknowledge-btn">I Understand</button>
+            </div>
+        </div>
+
+        <div class="container">
+            <div id="questions-list">
+                <h2>Questions</h2>
+                <ul id="questions-container"></ul>
+            </div>
+            
+            <div id="coding-area">
+                <div id="question-display">
+                    <h2 id="question-title">Select a question to begin</h2>
+                    <div id="question-description"></div>
+                    <div id="question-example"></div>
+                </div>
+                
+                <div id="code-editor-container">
+                    <div id="language-selector">
+                        <label for="language">Language:</label>
+                        <select id="language">
+                            <option value="python">Python</option>
+                            <option value="java">Java</option>
+                            <option value="cpp">C++</option>
+                            <option value="c">C</option>
+                        </select>
+                    </div>
+                    <textarea id="code-editor" placeholder="Write your code here..."></textarea>
+                    <button id="run-btn">Run Code</button>
+                    <button id="submit-btn">Submit</button>
+                </div>
+                
+                <div id="output-container">
+                    <h3>Test Results</h3>
+                    <div id="test-results"></div>
+                </div>
+            </div>
+        </div>
+    </div>
+
+    <script src="questions.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
